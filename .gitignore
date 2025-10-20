@@ -1,0 +1,21 @@
+# Dependencias
+# La carpeta node_modules es muy grande y contiene librerías que se instalan
+# fácilmente con 'npm install'. Nunca debe subirse a Git.
+/node_modules
+
+# Logs y Archivos Temporales de NPM/Yarn
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn-cache
+
+# Archivos de Entorno y Configuración Local
+# Esto evita que subas claves, URLs de bases de datos o contraseñas reales (si pasaras a MongoDB)
+.env
+.DS_Store # Archivo de macOS para almacenar vistas de carpeta
+
+# Archivos de Build y Caché (si usaras un frontend en el futuro)
+/dist
+/build
+.cache
